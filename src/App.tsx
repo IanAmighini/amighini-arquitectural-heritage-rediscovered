@@ -11,6 +11,8 @@ const App = () => (
   <LazyMotion features={domAnimation} strict>
     <Routes>
       <Route path="/" element={<Index />} />
+      {/* /index.html es la misma portada (el servidor igual redirige a /) */}
+      <Route path="/index.html" element={<Index />} />
       {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
       <Route path="*" element={<NotFound />} />
     </Routes>
